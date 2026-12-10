@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <strong>💻 AI &amp; Software Developer &nbsp;|&nbsp; 🚀 Tech Enthusiast</strong>
+  <strong>💻 Software Developer &nbsp;|&nbsp; 🚀 Tech Enthusiast</strong>
   <br />
   <code>| Code • Learn • Build • Grow |</code>
 </p>
@@ -46,22 +46,4 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0066ff,50:00d2ff,100:00ff9d&height=4" width="100%" />
 </p>
 
-## 👤 About Me
 
-<table>
-  <tr>
-    <td width="55%" valign="top">
-
-```javascript
-class Developer {
-    constructor() {
-        this.name = "JagannathProgrammer";
-        this.role = "Software Developer";
-        this.interests = [
-            "Web Development", "AI & ML", "Programming"
-        ];
-    }
-    sayHello() {
-        return "Thanks for visiting my GitHub! 🚀";
-    }
-}
