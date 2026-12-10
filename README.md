@@ -1,18 +1,54 @@
-# 👋 Welcome to My GitHub!
+<!-- Neon Top Wave / Header -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d2ff,50:3a7bd5,100:8e2de2&height=120&section=header" width="100%" />
 
-\<h1 align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2000&pause=500&color=00D9FF&center=true&vCenter=true&width=600&lines=JagannathProgrammer;Welcome+to+my+Profile!;AI+%26+Software+Developer;Code+%7C+Learn+%7C+Build](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=32\&duration=2000\&pause=500\&color=00D9FF\&center=true\&vCenter=true\&width=600\&lines=JagannathProgrammer;Welcome+to+my+Profile!;AI+%26+Software+Developer;Code+%7C+Learn+%7C+Build)" /> \</h1>
+  <!-- Typing Animation Title -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=JagannathProgrammer" alt="Typing SVG" />
+  </a>
 
-\<h3 align="center">💻 Software Developer | 🚀 Tech Enthusiast\</h3>
+  <h3>💻 AI & Software Developer &nbsp;|&nbsp; 🚀 Tech Enthusiast</h3>
+  <p><code>| Code • Learn • Build • Grow |</code></p>
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=transparent&color=gradient&height=100&section=header&text=BLINK&fontSize=50&fontColor=00D9FF](https://capsule-render.vercel.app/api?type=transparent\&color=gradient\&height=100\&section=header\&text=BLINK\&fontSize=50\&fontColor=00D9FF)"/> \</p>
+  <!-- Social Badges -->
+  <p>
+    <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank">
+      <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://instagram.com/YOUR_INSTAGRAM" target="_blank">
+      <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    </a>
+    <a href="https://facebook.com/YOUR_FACEBOOK" target="_blank">
+      <img src="https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+    </a>
+    <a href="mailto:YOUR_EMAIL@gmail.com">
+      <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    </a>
+  </p>
 
-\<p align="center">   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="YOUR_INSTAGRAM_URL">     \<img src="[https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)"/>   \</a>   \<a href="mailto\:YOUR_EMAIL">     \<img src="[https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a> \</p>
+  <!-- Support Me Badge -->
+  <p>
+    <a href="https://paypal.me/YOUR_PAYPAL" target="_blank">
+      <img src="https://img.shields.io/badge/SUPPORT%20ME-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="PayPal" />
+    </a>
+  </p>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=JagannathProgrammer&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge](https://komarev.com/ghpvc/?username=JagannathProgrammer\&label=PROFILE+VIEWS\&color=00D9FF\&style=for-the-badge)"/> \</p>
+  <!-- Profile Views Counter -->
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=JagannathProgrammer&label=PROFILE%20VIEWS&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
+  </p>
 
----
+  <!-- Gradient Divider -->
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+</div>
 
-## 👨‍💻 About Me
+<br/>
+
+## 👤 About Me
+
+<table>
+  <tr>
+    <td width="55%">
 
 ```javascript
 class Developer {
@@ -20,40 +56,11 @@ class Developer {
     this.name = "JagannathProgrammer";
     this.role = "Software Developer";
     this.interests = [
-      "Programming",
-      "Web Development",
-      "Artificial Intelligence",
-      "Technology"
+      "Web Development", "AI & ML", "Programming"
     ];
-    this.motto = "Code. Learn. Build. Repeat.";
   }
 
   sayHello() {
-    return "Thanks for visiting my GitHub!";
+    return "Thanks for visiting my GitHub! 🚀";
   }
 }
-
-const me = new Developer();
-```
-
-## 🚀 My Skills
-
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=html,css,js,python,java,cpp,c,git,github,vscode](https://skillicons.dev/icons?i=html,css,js,python,java,cpp,c,git,github,vscode)" /> \</p>
-
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=JagannathProgrammer&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=JagannathProgrammer\&show_icons=true\&theme=tokyonight\&hide_border=true)"/>   \<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=JagannathProgrammer&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=JagannathProgrammer\&layout=compact\&theme=tokyonight\&hide_border=true)"/> \</p>
-
-\<p align="center">   \<img width="70%" src="[https://github-readme-streak-stats.herokuapp.com/?user=JagannathProgrammer&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=JagannathProgrammer\&theme=tokyonight\&hide_border=true)"/> \</p>
-
-## 🏆 GitHub Trophies
-
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=JagannathProgrammer&theme=tokyonight&no-frame=true&row=1](https://github-profile-trophy.vercel.app/?username=JagannathProgrammer\&theme=tokyonight\&no-frame=true\&row=1)"/>
-\</p>
-
----
-
-\<h3 align="center">✨ Thanks for visiting my profile! ✨\</h3>
-
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=100\&section=footer)"/> \</p>
