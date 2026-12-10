@@ -73,39 +73,3 @@ const me = new Developer();
 ```
 
 
-name: Generate Snake
-
-on:
-  # Runs automatically every day at midnight UTC
-  schedule:
-    - cron: "0 0 * * *"
-  # Allows you to run the workflow manually from the Actions tab
-  workflow_dispatch:
-  # Runs whenever you push to the main branch
-  push:
-    branches:
-      - main
-
-jobs:
-  generate:
-    permissions:
-      contents: write
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-
-    steps:
-      - name: Generate GitHub Contributions Snake
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
-
-      - name: Push Snake SVGs to the output branch
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
