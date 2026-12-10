@@ -47,3 +47,29 @@
 </p>
 
 
+
+## 👨‍💻 About Me
+
+```javascript
+class Developer {
+  constructor() {
+    this.name = "JagannathProgrammer";
+    this.role = "Software Developer";
+    this.interests = [
+      "Programming",
+      "Web Development",
+      "Artificial Intelligence",
+      "Technology"
+    ];
+    this.motto = "Code. Learn. Build. Repeat.";
+  }
+
+  sayHello() {
+    return "Thanks for visiting my GitHub!";
+  }
+}
+
+const me = new Developer();
+```
+
+
