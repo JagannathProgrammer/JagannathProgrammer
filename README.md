@@ -6,7 +6,7 @@
 <!-- Typing Title & Tagline -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=JagannathProgrammer" alt="JagannathProgrammer" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=JagannathProgrammer" alt="Jagannath Karmakar" />
   </a>
 </p>
 
