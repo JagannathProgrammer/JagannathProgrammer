@@ -91,28 +91,43 @@ const me = new Developer();
 
 <div align="center">
 
-#### Languages
-![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+#### Languages & Web
 ![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-#### Frontend & Backend
-![React](https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/EXPRESS-000000?style=for-the-badge&logo=express&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-#### Database & Cloud
-![MongoDB](https://img.shields.io/badge/MONGODB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+#### Backend & Frameworks
+![Spring](https://img.shields.io/badge/SPRING-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/SPRING_BOOT-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Hibernate](https://img.shields.io/badge/HIBERNATE-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![Servlet](https://img.shields.io/badge/SERVLET-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![JSP](https://img.shields.io/badge/JSP-F89820?style=for-the-badge&logo=openjdk&logoColor=white)
+![JDBC](https://img.shields.io/badge/JDBC-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![HTTP](https://img.shields.io/badge/HTTP-005A9C?style=for-the-badge)
+![Web Server](https://img.shields.io/badge/WEB_SERVER-24292E?style=for-the-badge)
+
+#### Database, Servers & Tools
+![MySQL](https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Apache Tomcat](https://img.shields.io/badge/APACHE_TOMCAT-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black)
+![Maven](https://img.shields.io/badge/MAVEN-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Eclipse](https://img.shields.io/badge/ECLIPSE-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
+![Postman](https://img.shields.io/badge/POSTMAN-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
 
 <br />
 
-[![My Skills](https://skillicons.dev/icons?i=py,cpp,java,js,react,nodejs,express,html,css,mongodb,aws,docker,git,linux&perline=7)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=java,js,html,css,spring,hibernate,mysql,maven,eclipse,postman,git,github&perline=6)](https://skillicons.dev)
 
 </div>
+
+
+![Top Language](https://img.shields.io/badge/TOP_LANGUAGE-JAVA%20☕-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=30363d)
+
+#### Top Languages (by usage)
+
+![Java](https://img.shields.io/badge/Java-55%25-ED8B00?style=flat-square&logo=openjdk&logoColor=white&labelColor=30363d)
+![JavaScript](https://img.shields.io/badge/JavaScript-20%25-F7DF1E?style=flat-square&logo=javascript&logoColor=black&labelColor=30363d)
+![HTML5](https://img.shields.io/badge/HTML5-15%25-E34F26?style=flat-square&logo=html5&logoColor=white&labelColor=30363d)
+![CSS3](https://img.shields.io/badge/CSS3-10%25-1572B6?style=flat-square&logo=css3&logoColor=white&labelColor=30363d)
