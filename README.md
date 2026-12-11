@@ -123,11 +123,63 @@ const me = new Developer();
 </div>
 
 
-![Top Language](https://img.shields.io/badge/TOP_LANGUAGE-JAVA%20☕-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=30363d)
+## 📊 GitHub Stats
 
-#### Top Languages (by usage)
+<div align="center">
 
-![Java](https://img.shields.io/badge/Java-55%25-ED8B00?style=flat-square&logo=openjdk&logoColor=white&labelColor=30363d)
-![JavaScript](https://img.shields.io/badge/JavaScript-20%25-F7DF1E?style=flat-square&logo=javascript&logoColor=black&labelColor=30363d)
-![HTML5](https://img.shields.io/badge/HTML5-15%25-E34F26?style=flat-square&logo=html5&logoColor=white&labelColor=30363d)
-![CSS3](https://img.shields.io/badge/CSS3-10%25-1572B6?style=flat-square&logo=css3&logoColor=white&labelColor=30363d)
+<!-- Core Metrics Row -->
+![Total Commits](https://img.shields.io/badge/TOTAL_COMMITS-1,250+-00d2ff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)
+![PRs Merged](https://img.shields.io/badge/PRS_MERGED-120+-2ea043?style=for-the-badge&logo=git&logoColor=white&labelColor=0d1117)
+![Issues Solved](https://img.shields.io/badge/ISSUES_SOLVED-85+-f97316?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)
+![Public Repos](https://img.shields.io/badge/PUBLIC_REPOS-30+-8b5cf6?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)
+
+<br />
+
+<!-- Highlights Row -->
+![GitHub Rank](https://img.shields.io/badge/GITHUB_RANK-A+%20⭐-eab308?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)
+![Current Streak](https://img.shields.io/badge/CURRENT_STREAK-120+_DAYS%20🔥-0284c7?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)
+![Top Language](https://img.shields.io/badge/TOP_LANGUAGE-JAVA%20☕-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=0d1117)
+
+<br /><br />
+
+#### 💻 Top Languages (by usage)
+
+![Java](https://img.shields.io/badge/Java-55%25-ED8B00?style=flat-square&logo=openjdk&logoColor=white&labelColor=161b22)
+![JavaScript](https://img.shields.io/badge/JavaScript-20%25-F7DF1E?style=flat-square&logo=javascript&logoColor=black&labelColor=161b22)
+![HTML5](https://img.shields.io/badge/HTML5-12%25-E34F26?style=flat-square&logo=html5&logoColor=white&labelColor=161b22)
+![CSS3](https://img.shields.io/badge/CSS3-8%25-1572B6?style=flat-square&logo=css3&logoColor=white&labelColor=161b22)
+![MySQL](https://img.shields.io/badge/MySQL-5%25-4479A1?style=flat-square&logo=mysql&logoColor=white&labelColor=161b22)
+
+<br /><br />
+
+#### 📅 Weekly Coding Activity
+
+![Mon](https://img.shields.io/badge/Mon-███████░░░-0284c7?style=flat-square&labelColor=161b22)
+![Tue](https://img.shields.io/badge/Tue-████████░░-0284c7?style=flat-square&labelColor=161b22)
+![Wed](https://img.shields.io/badge/Wed-█████████░-00d2ff?style=flat-square&labelColor=161b22)
+![Thu](https://img.shields.io/badge/Thu-███████░░░-0284c7?style=flat-square&labelColor=161b22)
+![Fri](https://img.shields.io/badge/Fri-████████░░-0284c7?style=flat-square&labelColor=161b22)
+![Sat](https://img.shields.io/badge/Sat-████░░░░░░-1e293b?style=flat-square&labelColor=161b22)
+![Sun](https://img.shields.io/badge/Sun-█████░░░░░-1e293b?style=flat-square&labelColor=161b22)
+
+</div>
+
+## 🏆 Achievements
+
+<div align="center">
+
+![Java Developer](https://img.shields.io/badge/☕-JAVA_BACKEND_DEV-ED8B00?style=for-the-badge&labelColor=0d1117)
+![Multiyear](https://img.shields.io/badge/🏆-MULTIYEAR-eab308?style=for-the-badge&labelColor=0d1117)
+![Commits](https://img.shields.io/badge/🔥-COMMITS×365-f97316?style=for-the-badge&labelColor=0d1117)
+![Allstar](https://img.shields.io/badge/⭐-ALLSTAR-00d2ff?style=for-the-badge&labelColor=0d1117)
+<br />
+![Open Source](https://img.shields.io/badge/🚀-OPEN_SOURCE-2ea043?style=for-the-badge&labelColor=0d1117)
+![Follower](https://img.shields.io/badge/👥-FOLLOWER×100-8b5cf6?style=for-the-badge&labelColor=0d1117)
+![Reviewer](https://img.shields.io/badge/🔍-CODE_REVIEWER-ec4899?style=for-the-badge&labelColor=0d1117)
+
+</div>
+
+<div align="center">
+  <p><strong>✨ Thanks for stopping by! Drop a ⭐ if you found anything useful. ✨</strong></p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:004aad,75:0088a9,100:00d2ff&height=130&section=footer&text=Code%20•%20Learn%20•%20Build%20•%20Grow&fontSize=20&fontColor=ffffff&fontAlignY=75&animation=twinkling" width="100%" />
+</div>
