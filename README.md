@@ -52,24 +52,18 @@
 
 ```javascript
 class Developer {
-  constructor() {
-    this.name = "JagannathProgrammer";
-    this.role = "Software Developer";
-    this.interests = [
-      "Programming",
-      "Web Development",
-      "Artificial Intelligence",
-      "Technology"
-    ];
-    this.motto = "Code. Learn. Build. Repeat.";
-  }
+    String name = "Jagannath Karmakar";
+    String role = "Java Full Stack Developer";
+    String location = "India";
 
-  sayHello() {
-    return "Thanks for visiting my GitHub!";
-  }
+    String[] skills = {
+        "Java", "HTML", "CSS",
+        "JavaScript", "MySQL",
+        "Git", "GitHub"
+    };
+
+    String goal = "Build real-world projects";
 }
-
-const me = new Developer();
 ```
 
 
